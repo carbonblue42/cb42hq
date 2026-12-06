@@ -1,4 +1,3 @@
-Owned and Operated by seunghyo@gmail.com 
 
 ## Legal
 
